@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Pordeus Gonzalez | Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Inicio">DPG</a>
+        <nav class="main-nav" aria-label="Navegacao principal">
+            <a href="#sobre">Sobre mim</a>
+            <a href="#stacks">Stacks</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero" aria-label="Apresentacao">
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-content reveal">
+                <p class="eyebrow">Ciências da Computação</p>
+                <h1>Daniel Pordeus Gonzalez</h1>
+                <p class="hero-copy">
+                    Desenvolvedor em formação, criando interfaces, estudando lógica e transformando ideias em experiências digitais.
+                </p>
+                <div class="hero-actions" aria-label="Acoes principais">
+                    <a class="button primary" href="#contato">Fale comigo</a>
+                    <a class="button secondary" href="#stacks">Ver stacks</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section about-section">
+            <div class="section-inner reveal">
+                <p class="section-kicker">Sobre mim</p>
+                <h2>Estudo, prática e vontade de construir.</h2>
+                <p>
+                    Olá meu nome é Daniel Pordeus Gonzalez, Estudo Programação desde 2020.
+                    Sou estudante de Ciências da Computação e gosto de aprender criando projetos que juntam
+                    organização, raciocínio lógico e uma boa experiência para quem usa.
+                </p>
+                <p>
+                    Tenho interesse em desenvolvimento web, interfaces modernas, automação e resolução de problemas
+                    com código. Minha jornada passa por fundamentos importantes, como estrutura de dados, lógica,
+                    algoritmos e boas práticas, sempre buscando evoluir com projetos reais e novos desafios.
+                </p>
+            </div>
+        </section>
+
+        <section id="stacks" class="section stacks-section">
+            <div class="section-inner">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Minhas stacks</p>
+                    <h2>Tecnologias que fazem parte da minha rotina.</h2>
+                </div>
+                <div class="stack-grid" aria-label="Lista de stacks">
+                    <article class="stack-card reveal">
+                        <span aria-hidden="true">🌐</span>
+                        <h3>HTML</h3>
+                    </article>
+                    <article class="stack-card reveal">
+                        <span aria-hidden="true">🎨</span>
+                        <h3>CSS</h3>
+                    </article>
+                    <article class="stack-card reveal">
+                        <span aria-hidden="true">⚡</span>
+                        <h3>JavaScript</h3>
+                    </article>
+                    <article class="stack-card reveal">
+                        <span aria-hidden="true">☕</span>
+                        <h3>Java</h3>
+                    </article>
+                    <article class="stack-card reveal">
+                        <span aria-hidden="true">🐍</span>
+                        <h3>Python</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section contact-section">
+            <div class="section-inner">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Contato</p>
+                    <h2>Vamos conversar.</h2>
+                </div>
+                <div class="contact-grid">
+                    <a class="contact-card reveal" href="mailto:danielpordeusgonzalez@gmail.com">
+                        <span aria-hidden="true">📧</span>
+                        <strong>Email</strong>
+                        <small>danielpordeusgonzalez@gmail.com</small>
+                    </a>
+                    <a class="contact-card reveal" href="https://www.linkedin.com/in/danielpordeusgonzalez/" target="_blank" rel="noopener noreferrer">
+                        <span aria-hidden="true">🔗</span>
+                        <strong>LinkedIn</strong>
+                        <small>danielpordeusgonzalez</small>
+                    </a>
+                    <a class="contact-card reveal" href="https://github.com/danielpordeusgonzalez" target="_blank" rel="noopener noreferrer">
+                        <span aria-hidden="true">💻</span>
+                        <strong>GitHub</strong>
+                        <small>danielpordeusgonzalez</small>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Daniel Pordeus Gonzalez</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
